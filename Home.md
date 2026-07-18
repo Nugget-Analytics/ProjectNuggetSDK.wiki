@@ -12,6 +12,4 @@ Choose a section below to get started.
 - [[Mods]]
 - [[Usage]]
 
-## Finishing Up
-
-- [[Ending]]
+More information can be on the ``README.MD`` on the repository.
