@@ -19,7 +19,7 @@ Now, we can start with the setup process.
 
 1. Go to "Code" at the top of this repository and click "Download ZIP", extract the ZIP file.
 2. Open the extracted folder in Unity 2022.3.45f1 and ensure you have the Android platform selected
-3. Go to ``Scenes/`` and open ``SDK.scene``.
+3. Go to ``Assets/Scenes`` and open ``SDK.scene``.
 4. Select "MapRoot" in the scene, on the Inspector you can change your map name and build the map whenever your ready.
 5. Drag all your map objects under the "MapRoot" object, always make sure everything you want to have collisions has a "Mesh Collider" component, also ensure your SpawnPosition is correct and that your "ExitButton" teleporter is accessible.
 
