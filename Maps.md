@@ -1,6 +1,10 @@
 # Project Nugget SDK
 This page will help you learn how to setup and make your own custom maps for Project Nugget with the official modding SDK.
 
+<p align="left">
+  <img src="https://raw.githubusercontent.com/Nugget-Analytics/ProjectNuggetSDK/main/.github/teleporter.png" width="550">
+</p>
+
 ## Notes
 
 At this time, only custom maps can be created, however mod support is in the works!
