@@ -27,7 +27,7 @@ Now, we can start with the setup process.
 **You can also move around the SpawnPosition to see how the player scale is compared to your map.**
 
 ## Submission
-You can submit maps for approval here: https://mod.io/g/project-nugget
+You can submit maps for approval in our Discord which can be found on the main repository page.
 
 To manually test before approval, follow the steps below:
 - Ensure you built your map into a file
