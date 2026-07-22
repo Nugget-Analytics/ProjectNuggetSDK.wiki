@@ -11,8 +11,12 @@ At this time, only custom maps can be created, however mod support is in the wor
 Scripts do not save in maps either, so you can only make simple maps with no scripting until further support is added.
 
 SpawnPositions and ExitButtons can not be scaled, and they can not have multiple at this time.
+
 Every map's ExitButton must use the same red teleporter model that it has by default or it will not be approved.
+
 Every map's ExitButton must be clear and accessible for ease to enter and leave maps.
+
+Ensure that the objects you want the player to walk on has Mesh Collider (or whatever collider fits your mesh best)
 
 ## Setup
 Now, we can start with the setup process.
