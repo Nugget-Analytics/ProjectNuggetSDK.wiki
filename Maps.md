@@ -10,7 +10,7 @@ This page will help you learn how to setup and make your own custom maps for Pro
 At this time, only custom maps can be created, however mod support is in the works!
 Scripts do not save in maps either, so you can only make simple maps with no scripting until further support is added.
 
-SpawnPositions and ExitButtons can not be scaled, and they can not have multiple at this time.
+You can not have multiple SpawnPoint objects.
 
 Every map's ExitButton must use the same red teleporter model that it has by default or it will not be approved.
 
@@ -27,8 +27,57 @@ Now, we can start with the setup process.
 4. Select "MapRoot" in the scene, on the Inspector you can change your map name and build the map whenever your ready.
 5. Drag all your map objects under the "MapRoot" object, always make sure everything you want to have collisions has a "Mesh Collider" component, also ensure your SpawnPosition is correct and that your "ExitButton" teleporter is accessible.
 
-**You can not rename "ExitButton" or "SpawnPosition" or change what the models look like, also at this time you can not have multiple ExitButtons.**
+**You can not rename "ExitButton" or "SpawnPosition" or change what the ExitButton model looks like**
 **You can also move around the SpawnPosition to see how the player scale is compared to your map.**
+
+## Instance prefabs
+In this SDK, you can go in ``Assets/MapPrefabs`` and there will be prefabs you can drag into your map and use!
+
+These 'instance prefabs' are pretty much just things from the actual game that work in your map, for example you can drag in a "GorillaGliderInstance" to add gliders to your map for players to fly with!
+
+As of now, there is support for:
+- Ropes
+- Water
+- Gliders
+- Size Changers
+- Computers
+- Wardrobes
+- Mirrors
+- Wind Tunnels
+- Spawn Positions
+- Exit Teleporters
+
+**Instance prefabs can not be edited, the object you see in the SDK is only a preview of where it'll spawn in-game.**
+
+**You can only scale, rotate, and position instance prefabs at this time.**
+
+## Lighting
+You can add a Realtime light in the top left by clicking the **Plus** icon to open the GameObject dropdown.
+
+- While in the GameObject dropdown, you can go to Light --> Point Light (or whatever you are trying to add)
+- Ensure it is set to Realtime, and not Baked.
+- In the Inspector, edit your light settings to how you prefer.
+
+**Baking is not supported at this time, you can only use realtime lighting until then.**
+
+## Creating text
+When using text, you can use the Gorilla Tag "Utopium" font which is built into the project.
+
+TextMeshPro is not supported at this time, you can only use Unity UI and TextMesh currently.
+
+If your text shows through walls, you can fix this by creating a new material using the texture of your font, and setting the material to use the ``TextMesh_URP`` shader.
+
+## Creating volumes
+You can add URP volumes to your map to add post-processing like Bloom, Motion-blur and more.
+
+To add a volume to your scene and edit its Volume Profile, follow these steps:
+
+- Go to GameObject > Volume and select a GameObject.
+- In the Scene or Hierarchy view, select the new GameObject to view it in the Inspector.
+- In the Volume component, assign a Volume Profile asset. To create a new Volume Profile, select New.
+- The list of Volume Overrides that the Volume Profile contains appears below the Volume Profile asset. You can add or remove Volume Overrides and edit their properties. Refer to Unity's manual on [Volume Overrides](https://docs.unity3d.com/Manual//urp/VolumeOverrides.html) for more information about changing the Volume Overrides and properties.
+
+**Please keep in mind how bright some effects can look in VR!**
 
 ## Submission
 You can submit maps for approval in our Discord which can be found on the main repository page.
@@ -39,4 +88,4 @@ To manually test before approval, follow the steps below:
 - Find ``Android/data/com.NuggetAnalytics.NuggetProjects/files/SDKMaps`` and drag your map there.
 - When loading up the game and going to the **MAPS** category on the computer, you should see your map.
 
-**When testing a map, you will be dragged to a private server that is not joinable, only can be joined by someone loading the same map file as you. Other players will follow these steps to join you in a unapproved map.**
+**Ensure that your map does not have a file extension.**
