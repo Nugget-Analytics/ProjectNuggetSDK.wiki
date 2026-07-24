@@ -16,6 +16,8 @@ Every map's ExitButton must use the same red teleporter model that it has by def
 
 Every map's ExitButton must be clear and accessible for ease to enter and leave maps.
 
+Every map **MUST** have a barrier so you can not infinitely fall out of the map
+
 Ensure that the objects you want the player to walk on has Mesh Collider (or whatever collider fits your mesh best)
 
 ## Setup
