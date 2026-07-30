@@ -62,10 +62,16 @@ You can add a Realtime light in the top left by clicking the **Plus** icon to op
 
 **Baking is not supported at this time, you can only use realtime lighting until then.**
 
-## Creating text
-When using text, you can use the Gorilla Tag "Utopium" font which is built into the project.
+## Building your map 
+To build your map into a file for others to download and for submission, follow the steps below:
+- In your hiearchy, select ``MapRoot``
+- in the Inspector, assign ``MapName`` to what you want your map to show as in-game.
+- Select build map, when done it will bring you to the path the file is in, you can then submit that in the discord to get added!
 
-TextMeshPro is not supported at this time, you can only use Unity UI and TextMesh currently.
+## Creating text
+When using text, you can use the Gorilla Tag "Utopium" font which is built into the project or whatever font you want.
+
+TextMeshPro may not work in maps at this time, you can only use Unity UI and TextMesh currently.
 
 If your text shows through walls, you can fix this by creating a new material using the texture of your font, and setting the material to use the ``TextMesh_URP`` shader.
 
