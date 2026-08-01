@@ -62,6 +62,15 @@ You can add a Realtime light in the top left by clicking the **Plus** icon to op
 
 **Baking is not supported at this time, you can only use realtime lighting until then.**
 
+## Exporting with ProBuilder
+If your map uses ProBuilder, any component using a ProBuilder mesh will **NOT** be included in your map, you must export your model into a ``.asset`` in the ProBuilder window and use that instead.
+
+To convert your mesh into a ``.asset``:
+- Select the ProBuilder object you want to export in your Scene hierarchy.
+- Go to the top menu and select Tools > ProBuilder > Export > Export Asset (or click the Export button on the ProBuilder toolbar and select Asset)
+- Choose where you want it to save
+- Turn on options like Include Children and Replace Source.
+
 ## Building your map 
 To build your map into a file for others to download and for submission, follow the steps below:
 - In your hiearchy, select ``MapRoot``
