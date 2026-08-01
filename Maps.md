@@ -32,26 +32,24 @@ Now, we can start with the setup process.
 **You can not rename "ExitButton" or "SpawnPosition" or change what the ExitButton model looks like**
 **You can also move around the SpawnPosition to see how the player scale is compared to your map.**
 
-## Instance prefabs
-In this SDK, you can go in ``Assets/MapPrefabs`` and there will be prefabs you can drag into your map and use!
+## Building your map 
+To build your map into a file for others to download and for submission, follow the steps below:
+- In your hiearchy, select ``MapRoot``
+- in the Inspector, assign ``MapName`` to what you want your map to show as in-game.
+- Select build map, when done it will bring you to the path the file is in, you can then submit that in the discord to get added!
 
-These 'instance prefabs' are pretty much just things from the actual game that work in your map, for example you can drag in a "GorillaGliderInstance" to add gliders to your map for players to fly with!
+## Submission
+You can submit maps for approval in our Discord which can be found on the main repository page.
 
-As of now, there is support for:
-- Ropes
-- Water
-- Gliders
-- Size Changers
-- Computers
-- Wardrobes
-- Mirrors
-- Wind Tunnels
-- Spawn Positions
-- Exit Teleporters
+To manually test before approval, follow the steps below:
+- Ensure you built your map into a file
+- Use SideQuest or some other tool to access your headset files
+- Find ``Android/data/com.NuggetAnalytics.ProjectNuggetRevived/files/SDKMaps`` and drag your map there.
+- When loading up the game and going to the **MAPS** category on the computer, you should see your map.
 
-**Instance prefabs can not be edited, the object you see in the SDK is only a preview of where it'll spawn in-game.**
+**Ensure that your map does not have a file extension.**
 
-**You can only scale, rotate, and position instance prefabs at this time.**
+# Extras
 
 ## Lighting
 You can add a Realtime light in the top left by clicking the **Plus** icon to open the GameObject dropdown.
@@ -70,12 +68,6 @@ To convert your mesh into a ``.asset``:
 - Go to the top menu and select Tools > ProBuilder > Export > Export Asset (or click the Export button on the ProBuilder toolbar and select Asset)
 - Choose where you want it to save
 - Turn on options like Include Children and Replace Source.
-
-## Building your map 
-To build your map into a file for others to download and for submission, follow the steps below:
-- In your hiearchy, select ``MapRoot``
-- in the Inspector, assign ``MapName`` to what you want your map to show as in-game.
-- Select build map, when done it will bring you to the path the file is in, you can then submit that in the discord to get added!
 
 ## Creating text
 When using text, you can use the Gorilla Tag "Utopium" font which is built into the project or whatever font you want.
@@ -96,13 +88,22 @@ To add a volume to your scene and edit its Volume Profile, follow these steps:
 
 **Please keep in mind how bright some effects can look in VR!**
 
-## Submission
-You can submit maps for approval in our Discord which can be found on the main repository page.
+## Creating instance prefabs
+In this SDK, you can go in ``Assets/MapPrefabs`` and there will be prefabs you can drag into your map and use!
 
-To manually test before approval, follow the steps below:
-- Ensure you built your map into a file
-- Use SideQuest or some other tool to access your headset files
-- Find ``Android/data/com.NuggetAnalytics.ProjectNuggetRevived/files/SDKMaps`` and drag your map there.
-- When loading up the game and going to the **MAPS** category on the computer, you should see your map.
+These 'instance prefabs' are pretty much just things from the actual game that work in your map, for example you can drag in a "GorillaGliderInstance" to add gliders to your map for players to fly with!
 
-**Ensure that your map does not have a file extension.**
+As of now, there is support for:
+- Ropes
+- Water
+- Gliders
+- Computers
+- Wardrobes
+- Mirrors
+- Wind Tunnels
+- Spawn Positions
+- Exit Teleporters
+
+**Instance prefabs can not be edited, the object you see in the SDK is only a preview of where it'll spawn in-game.**
+
+**You can only scale, rotate, and position instance prefabs at this time.**
