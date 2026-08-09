@@ -72,21 +72,7 @@ To convert your mesh into a ``.asset``:
 ## Creating text
 When using text, you can use the Gorilla Tag "Utopium" font which is built into the project or whatever font you want.
 
-TextMeshPro may not work in maps at this time, you can only use Unity UI and TextMesh currently.
-
 If your text shows through walls, you can fix this by creating a new material using the texture of your font, and setting the material to use the ``TextMesh_URP`` shader.
-
-## Creating volumes
-You can add URP volumes to your map to add post-processing like Bloom, Motion-blur and more.
-
-To add a volume to your scene and edit its Volume Profile, follow these steps:
-
-- Go to GameObject > Volume and select a GameObject.
-- In the Scene or Hierarchy view, select the new GameObject to view it in the Inspector.
-- In the Volume component, assign a Volume Profile asset. To create a new Volume Profile, select New.
-- The list of Volume Overrides that the Volume Profile contains appears below the Volume Profile asset. You can add or remove Volume Overrides and edit their properties. Refer to Unity's manual on [Volume Overrides](https://docs.unity3d.com/Manual//urp/VolumeOverrides.html) for more information about changing the Volume Overrides and properties.
-
-**Please keep in mind how bright some effects can look in VR!**
 
 ## Creating instance prefabs
 In this SDK, you can go in ``Assets/MapPrefabs`` and there will be prefabs you can drag into your map and use!
@@ -94,12 +80,6 @@ In this SDK, you can go in ``Assets/MapPrefabs`` and there will be prefabs you c
 These 'instance prefabs' are pretty much just things from the actual game that work in your map, for example you can drag in a "GorillaGliderInstance" to add gliders to your map for players to fly with!
 
 As of now, there is support for:
-- Ropes
-- Water
-- Gliders
-- Computers
-- Wardrobes
-- Mirrors
 - Wind Tunnels
 - Spawn Positions
 - Exit Teleporters
