@@ -69,6 +69,27 @@ To convert your mesh into a ``.asset``:
 - Choose where you want it to save
 - Turn on options like Include Children and Replace Source.
 
+## Surface Values
+You can customize certain things on a object with a collider such as velocity multipliers which makes the player jump higher on said object.
+You can also change the Surface ID (override index) to change the audio that it plays when tapped, or make it slippery!
+
+To do this, add an ``SurfaceOverride`` component to an object with a collider, from there you can edit the Surface ID and Velocity Multiplier however you'd like!
+You can find the full list of Sound ID's [here](https://raw.githubusercontent.com/Nugget-Analytics/ProjectNuggetSDK/main/.github/soundids.txt)
+
+**We do not recommend using a Velocity Multiplier higher then 5!**
+
+## Object Triggers
+You can create a cube with a ``BoxCollider`` with ``isTrigger == true``, assign component ``MapObjectTrigger`` to get a trigger!
+
+Fill out the following fields in the inspector:
+- ``pressedMaterial`` : The material when toggled on or pressed
+- ``unpressedMaterial`` : The material when toggled off or unpressed
+- ``meshRenderer`` : The mesh to apply the material change to
+
+- ``objectsToEnable`` : The objects to enable when pressed / toggled on.
+- ``objectsToDisable`` : The objects to disable when pressed / toggled off.
+- ``toggleMode`` : If toggle is false, clicking the button will disable the ``objectsToDisable`` and enable the ``objectsToEnable``. If toggle is true then toggling it will enable the ``objectsToEnable`` and disable the ``objectsToDisable``, toggling again will flip it around.
+
 ## Creating text
 When using text, you can use the Gorilla Tag "Utopium" font which is built into the project or whatever font you want.
 
