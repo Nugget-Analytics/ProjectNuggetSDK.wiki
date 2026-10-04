@@ -44,7 +44,7 @@ You can submit maps for approval in our Discord which can be found on the main r
 To manually test before approval, follow the steps below:
 - Ensure you built your map into a file
 - Use SideQuest or some other tool to access your headset files
-- Find ``Android/data/com.NuggetAnalytics.ProjectNuggetRevived/files/SDKMaps`` and drag your map there.
+- Find ``Android/data/com.NuggetAnalytics.ProjectNuggets/files/SDKMaps`` and drag your map there.
 - When loading up the game and going to the **MAPS** category on the computer, you should see your map.
 
 **Ensure that your map does not have a file extension.**
